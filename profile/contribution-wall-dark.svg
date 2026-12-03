@@ -128,7 +128,7 @@
 <rect x="244" y="92" width="11" height="11" rx="2" fill="#006d32"><title>2026-03-20: 82 commits</title></rect>
 <rect x="244" y="106" width="11" height="11" rx="2" fill="#26a641"><title>2026-03-21: 188 commits</title></rect>
 <rect x="258" y="22" width="11" height="11" rx="2" fill="#0e4429"><title>2026-03-22: 49 commits</title></rect>
-<rect x="258" y="36" width="11" height="11" rx="2" fill="#39d353"><title>2026-03-23: 196 commits</title></rect>
+<rect x="258" y="36" width="11" height="11" rx="2" fill="#26a641"><title>2026-03-23: 196 commits</title></rect>
 <rect x="258" y="50" width="11" height="11" rx="2" fill="#26a641"><title>2026-03-24: 159 commits</title></rect>
 <rect x="258" y="64" width="11" height="11" rx="2" fill="#26a641"><title>2026-03-25: 194 commits</title></rect>
 <rect x="258" y="78" width="11" height="11" rx="2" fill="#006d32"><title>2026-03-26: 105 commits</title></rect>
@@ -354,7 +354,7 @@
 <rect x="706" y="22" width="11" height="11" rx="2" fill="#26a641"><title>2026-11-01: 195 commits</title></rect>
 <rect x="706" y="36" width="11" height="11" rx="2" fill="#26a641"><title>2026-11-02: 169 commits</title></rect>
 <rect x="706" y="50" width="11" height="11" rx="2" fill="#26a641"><title>2026-11-03: 130 commits</title></rect>
-<rect x="706" y="64" width="11" height="11" rx="2" fill="#39d353"><title>2026-11-04: 196 commits</title></rect>
+<rect x="706" y="64" width="11" height="11" rx="2" fill="#26a641"><title>2026-11-04: 196 commits</title></rect>
 <rect x="706" y="78" width="11" height="11" rx="2" fill="#006d32"><title>2026-11-05: 110 commits</title></rect>
 <rect x="706" y="92" width="11" height="11" rx="2" fill="#39d353"><title>2026-11-06: 216 commits</title></rect>
 <rect x="706" y="106" width="11" height="11" rx="2" fill="#26a641"><title>2026-11-07: 166 commits</title></rect>
@@ -376,14 +376,15 @@
 <rect x="748" y="36" width="11" height="11" rx="2" fill="#39d353"><title>2026-11-23: 243 commits</title></rect>
 <rect x="748" y="50" width="11" height="11" rx="2" fill="#39d353"><title>2026-11-24: 208 commits</title></rect>
 <rect x="748" y="64" width="11" height="11" rx="2" fill="#39d353"><title>2026-11-25: 434 commits</title></rect>
-<rect x="748" y="78" width="11" height="11" rx="2" fill="#26a641"><title>2026-11-26: 190 commits</title></rect>
-<rect x="748" y="92" width="11" height="11" rx="2" fill="#39d353"><title>2026-11-27: 244 commits</title></rect>
-<rect x="748" y="106" width="11" height="11" rx="2" fill="#26a641"><title>2026-11-28: 172 commits</title></rect>
-<rect x="762" y="22" width="11" height="11" rx="2" fill="#006d32"><title>2026-11-29: 78 commits</title></rect>
-<rect x="762" y="36" width="11" height="11" rx="2" fill="#39d353"><title>2026-11-30: 363 commits</title></rect>
-<rect x="762" y="50" width="11" height="11" rx="2" fill="#39d353"><title>2026-12-01: 379 commits</title></rect>
-<rect x="762" y="64" width="11" height="11" rx="2" fill="#0e4429"><title>2026-12-02: 23 commits</title></rect>
-<text x="34" y="137">49,996 commits across 193 repositories in the last year</text>
+<rect x="748" y="78" width="11" height="11" rx="2" fill="#39d353"><title>2026-11-26: 206 commits</title></rect>
+<rect x="748" y="92" width="11" height="11" rx="2" fill="#39d353"><title>2026-11-27: 253 commits</title></rect>
+<rect x="748" y="106" width="11" height="11" rx="2" fill="#26a641"><title>2026-11-28: 179 commits</title></rect>
+<rect x="762" y="22" width="11" height="11" rx="2" fill="#006d32"><title>2026-11-29: 79 commits</title></rect>
+<rect x="762" y="36" width="11" height="11" rx="2" fill="#39d353"><title>2026-11-30: 387 commits</title></rect>
+<rect x="762" y="50" width="11" height="11" rx="2" fill="#39d353"><title>2026-12-01: 457 commits</title></rect>
+<rect x="762" y="64" width="11" height="11" rx="2" fill="#39d353"><title>2026-12-02: 202 commits</title></rect>
+<rect x="762" y="78" width="11" height="11" rx="2" fill="#0e4429"><title>2026-12-03: 18 commits</title></rect>
+<text x="34" y="137">50,328 commits across 193 repositories in the last year</text>
 <text x="607" y="137">Less</text>
 <rect x="639" y="128" width="11" height="11" rx="2" fill="#161b22"/>
 <rect x="653" y="128" width="11" height="11" rx="2" fill="#0e4429"/>

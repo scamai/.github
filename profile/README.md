@@ -32,7 +32,7 @@ Backed by **[Berkeley SkyDeck](https://skydeck.berkeley.edu/)** ([Batch 20](http
 * **Eva Detection Models:** Our proprietary Eva-v1-Fast and Eva-v1-Pro models deliver industry-leading deepfake detection across images, video, and audio.
 * **Multi-Modal Analysis:** Vision detection, audio detection, and GenAI content verification — covering the full spectrum of synthetic media threats.
 * **Developer-Friendly APIs:** RESTful APIs designed for easy integration — get up and running in under 10 minutes.
-* **Enterprise Ready:** SOC 2 Type II certified and GDPR compliant, with ScamDB-powered threat intelligence built in.
+* **Enterprise Ready:** ScamDB-powered threat intelligence built in.
 
 ## 🔬 Open Research & Open Source
 

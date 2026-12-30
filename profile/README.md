@@ -9,7 +9,7 @@
     Detect deepfakes, synthetic media, and forged documents in real time.
   </p>
   <p>
-    95.3% detection accuracy. Processing times under 200ms.
+    98.2% deepfakes caught.
   </p>
   <p>
     <a href="https://scam.ai"><strong>Scam AI</strong></a> ·
@@ -29,7 +29,7 @@ Backed by **[Berkeley SkyDeck](https://skydeck.berkeley.edu/)** ([Batch 20](http
 
 ## ✨ Our Technology
 
-* **Eva Detection Models:** Our proprietary Eva-v1-Fast and Eva-v1-Pro models deliver industry-leading deepfake detection across images, video, and audio.
+* **Eva Detection Model:** Our own model checks photos, video and voice recordings through one API.
 * **Multi-Modal Analysis:** Vision detection, audio detection, and GenAI content verification — covering the full spectrum of synthetic media threats.
 * **Developer-Friendly APIs:** RESTful APIs designed for easy integration — get up and running in under 10 minutes.
 * **Enterprise Ready:** ScamDB-powered threat intelligence built in.
